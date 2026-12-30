@@ -11,13 +11,6 @@ Software engineer from :india: working on blockchain infrastructure, smart contr
 - 2x ETHGlobal Finalist
 - Portfolio: [saurav.tech](https://saurav.tech/)
 
-**Projects**
-
-- [svelte-chartjs](https://github.com/SauravKanchan/svelte-chartjs): Chart.js wrapper for Svelte, with 210K+ monthly npm downloads
-- [NewsAPI](https://github.com/dev3tools/NewsAPI): free news API that needs no API key
-- [Multilane](https://devfolio.co/projects/multilane-3ab9): use assets across chains without traditional bridging, ETHIndia 2023 finalist
-- [Forge Flamegraphs](https://ethglobal.com/showcase/forge-flamegraphs-0gr0p): flamegraphs for Solidity that help spot optimization opportunities, Scaling Ethereum 2024 finalist
-
 **Languages and Tools**
 
 ![Solidity](https://img.shields.io/badge/-Solidity-363636?style=flat&logo=solidity&logoColor=white)
